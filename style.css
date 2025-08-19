@@ -1,0 +1,422 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Josefin Sans' , sans-serif;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-image: url(./images/Profileshivangi.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 45px;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+.logo{
+    color:black;
+    font-size: 35px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+span{
+    color: #f9004d;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+}
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+nav ul li a:hover{
+    color:#f9004d;
+}
+.btn{
+    background-color: #f9004d;
+    color: black;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: transform .4s;
+}
+.btn:hover{
+    transform: scale(1.2);
+}
+.content{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    
+}
+.content h1{
+    color: black;
+    margin: 20px 0px 20px;
+    font-size: 75px;
+}
+.content h3{
+    color: black;
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+.content h4{
+    color: darkolivegreen;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+.about{
+    width:100%;
+    padding: 100px 0px;
+    background-color:#101010 ;
+    
+}
+.about img{
+    height:auto;
+    width:430px;
+}
+.about-text{
+    width:550px;
+    align-items: center;
+}
+.abmain{
+    width: 1130px;
+    max-width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.about-text h2{
+    color:white ;
+    font-size: 75px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.about-text h5{
+    color: white;
+    letter-spacing: 2px;
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+.about-text p{
+    color: #fcfc  ;
+    letter-spacing: 1px;
+    line-height: 28px;
+    font-size: 18px;
+    margin-bottom: 45px;
+}
+button{
+    background-color: #f9004d;
+    color:white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: .4s;
+}
+button:hover{
+    background-color: transparent;
+    border: 2px solid #f9004d ;
+    cursor: pointer;
+}
+.service{
+    background:#101010 ;
+    width: 100%;
+    padding: 100px 0px;
+}
+.title h2{
+    color: white;
+    font-size: 75px;
+    width: 1130px;
+    margin: 30px auto;
+    text-align: center;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+.card{
+    height: 365px;
+    width: 335px;
+    padding: 20px 35px;
+    background: #191919;
+    border-radius: 20px;
+    margin: 15px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.card i{
+    font-size: 50px;
+    display: block;
+    text-align: center;
+    margin: 25px 0px;
+    color: #f9004d;
+}
+h5{
+    color: white;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+.pra p{
+    color: #fcfc;
+    font-size: 16px;
+    line-height: 27px;
+    margin-bottom: 25px;
+}
+.card .button{
+    background-color: #f9004d;
+    color:white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 30px;
+    transition: .4s;
+}
+.card .button:hover{
+    background-color: transparent;
+    border: 2px solid #f9004d ;
+    cursor: pointer;
+}
+.contact-me{
+    width:100%;
+    height: 290px;
+    background: #101010 ;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.contact-me p{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.contact-me .button-two{
+    background-color: #f9004d;
+    color:white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: .4s;
+}
+.contact-me .button-two:hover{
+    background-color: transparent;
+    border: 2px solid #f9004d ;
+    cursor: pointer;
+}
+footer{
+    position:relative;
+    width: 100%;
+    height:400px;
+    background: #101010 ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+footer p:nth-child(1){
+    font-size: 30px;
+    color:white;
+    margin-bottom: 20px;
+    font-weight: bold;
+
+}
+footer p:nth-child(2){
+    color: white;
+    font-size: 17px;
+    width: 500px;
+    text-align: center;
+    line-height: 26px;
+}
+.social{
+    display: flex;
+}
+.social a{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9004d;
+    border-radius: 50%;
+    margin: 22px 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.social a:hover{
+    transform: scale(1.3);
+    transition: .3s;
+}
+/* Skills Section */
+.skills {
+  background: #101010;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list ul li {
+  display: inline-block;
+  margin: 12px 15px;
+  padding: 12px 25px;
+  background: #191919;
+  color: white;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: transform 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+.skills-list ul li:hover {
+  background: #f9004d;
+  transform: scale(1.1);
+}
+
+/* Project Section */
+.projects {
+  background: #191919;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #101010;
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: left;
+  transition: transform 0.3s ease, background 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  background: #222;
+}
+
+/* Headings */
+.project-card h3 {
+  margin-bottom: 15px;
+  color: #f9004d;
+}
+
+/* Details List */
+.project-details {
+  margin: 0 0 15px 15px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.project-details li {
+  margin-bottom: 8px;
+}
+
+/* Skills Used */
+.project-card p strong {
+  color: #ff6666;
+}
+
+/* Project Button */
+.project-btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.project-btn:hover {
+  background: #45a049;
+  transform: scale(1.05);
+  box-shadow: 0px 0px 12px rgba(76, 175, 80, 0.6);
+}
+
+
+
+/* Resume Section */
+.resume {
+  background: #101010;
+  text-align: center;
+  padding: 50px 0;
+}
+.resume p {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.resume-btn {
+  background-color: #f9004d;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.resume-btn:hover {
+  background: transparent;
+  border: 2px solid #f9004d;
+}
+
+
+.btn-talk {
+  display: inline-block;
+  background-color: #f9004d;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 13px 30px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-talk:hover {
+  background: transparent;
+  border: 2px solid #f9004d;
+  color: #f9004d;
+}
+
